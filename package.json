@@ -32,12 +32,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/reqpulse.git"
+    "url": "git+https://github.com/SIDD-builds/reqpulse.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/reqpulse/issues"
+    "url": "https://github.com/SIDD-builds/reqpulse/issues"
   },
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/reqpulse#readme",
+  "homepage": "https://github.com/SIDD-builds/reqpulse#readme",
   "keywords": [
     "express",
     "middleware",

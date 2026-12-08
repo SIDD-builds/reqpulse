@@ -20,5 +20,5 @@ This project follows [Semantic Versioning](https://semver.org/) and the [Keep a 
 - `reqpulse` CLI demo server
 - Test suite using `node:test` (Express + plain http)
 
-[Unreleased]: https://github.com/YOUR_GITHUB_USERNAME/reqpulse/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/YOUR_GITHUB_USERNAME/reqpulse/releases/tag/v1.0.0
+[Unreleased]: https://github.com/SIDD-builds/reqpulse/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/SIDD-builds/reqpulse/releases/tag/v1.0.0

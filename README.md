@@ -5,7 +5,7 @@
 [![npm](https://img.shields.io/npm/v/reqpulse.svg)](https://www.npmjs.com/package/reqpulse)
 ![license](https://img.shields.io/npm/l/reqpulse.svg)
 ![node](https://img.shields.io/node/v/reqpulse.svg)
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/reqpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/reqpulse/actions)
+[![CI](https://github.com/SIDD-builds/reqpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SIDD-builds/reqpulse/actions)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 Drop it into any Express or Node.js app with **one line** (`app.use(reqpulse())`) to get readable access logs, response-time headers, slow-request alerts and live traffic stats. You don't need Morgan + response-time + custom stats code.
@@ -222,7 +222,7 @@ Every release is listed in the [CHANGELOG](./CHANGELOG.md) and tagged on GitHub 
 ## Contributing
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/reqpulse.git
+git clone https://github.com/SIDD-builds/reqpulse.git
 cd reqpulse
 npm install
 npm test          # runs the node:test suite (CJS + ESM)
