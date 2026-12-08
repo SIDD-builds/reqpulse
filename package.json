@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "description": "Zero-dependency request logger + timing middleware for Express and Node.js http — coloured logs, X-Response-Time header, slow-request detection, live stats and events.",
   "main": "src/index.js",
+  "module": "src/index.mjs",
   "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
   "bin": {
     "reqpulse": "bin/reqpulse.js"
   },
@@ -11,14 +20,24 @@
     "src",
     "bin",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/*.test.js",
+    "test": "node --test test/*.test.js test/*.test.mjs",
     "demo": "node bin/reqpulse.js",
     "example": "node examples/express-app.js",
-    "prepublishOnly": "npm test"
+    "prepublishOnly": "npm test",
+    "version": "git add CHANGELOG.md"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/reqpulse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/reqpulse/issues"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/reqpulse#readme",
   "keywords": [
     "express",
     "middleware",
