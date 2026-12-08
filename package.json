@@ -1,0 +1,41 @@
+{
+  "name": "reqpulse",
+  "version": "1.0.0",
+  "description": "Zero-dependency request logger + timing middleware for Express and Node.js http — coloured logs, X-Response-Time header, slow-request detection, live stats and events.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "bin": {
+    "reqpulse": "bin/reqpulse.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/reqpulse.js",
+    "example": "node examples/express-app.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "express",
+    "middleware",
+    "logger",
+    "logging",
+    "http",
+    "request",
+    "response-time",
+    "performance",
+    "nodejs"
+  ],
+  "author": "Siddhanth Shiraguppi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "express": "^4.22.3"
+  }
+}
