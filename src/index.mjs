@@ -1,4 +1,4 @@
-// ESM entry: `import reqpulse from 'reqpulse'` or `import { reqpulse } from 'reqpulse'`
+// ESM entry: `import reqpulse from '@siddd18/reqpulse'` or `import { reqpulse } from '@siddd18/reqpulse'`
 import cjs from './index.js';
 
 export default cjs;

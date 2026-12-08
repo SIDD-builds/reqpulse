@@ -2,7 +2,7 @@
 
 // Run with: node examples/plain-http.js
 const http = require('node:http');
-const reqpulse = require('../src/index.js'); // in your project: require('reqpulse')
+const reqpulse = require('../src/index.js'); // in your project: require('@siddd18/reqpulse')
 
 const logger = reqpulse({ format: 'tiny' });
 

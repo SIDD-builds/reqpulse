@@ -5,8 +5,8 @@
  * reqpulse CLI — spins up a tiny demo server with reqpulse attached,
  * so you can see the logger in action without writing any code.
  *
- *   npx reqpulse                 # demo on port 3000, "dev" format
- *   npx reqpulse --port 8080 --format json --slow 200
+ *   npx @siddd18/reqpulse                 # demo on port 3000, "dev" format
+ *   npx @siddd18/reqpulse --port 8080 --format json --slow 200
  */
 
 const http = require('node:http');

@@ -2,9 +2,9 @@
 
 > Zero-dependency request logger + timing middleware for **Express** and plain **Node.js `http`**.
 
-[![npm](https://img.shields.io/npm/v/reqpulse.svg)](https://www.npmjs.com/package/reqpulse)
-![license](https://img.shields.io/npm/l/reqpulse.svg)
-![node](https://img.shields.io/node/v/reqpulse.svg)
+[![npm](https://img.shields.io/npm/v/@siddd18/reqpulse.svg)](https://www.npmjs.com/package/@siddd18/reqpulse)
+![license](https://img.shields.io/npm/l/@siddd18/reqpulse.svg)
+![node](https://img.shields.io/node/v/@siddd18/reqpulse.svg)
 [![CI](https://github.com/SIDD-builds/reqpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SIDD-builds/reqpulse/actions)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 
@@ -49,18 +49,18 @@ Drop it into any Express or Node.js app with **one line** (`app.use(reqpulse())`
 **Requirements:** Node.js 18 or newer. Express is optional (any 4.x or 5.x works).
 
 ```bash
-npm install reqpulse
+npm install @siddd18/reqpulse
 # or
-yarn add reqpulse
+yarn add @siddd18/reqpulse
 # or
-pnpm add reqpulse
+pnpm add @siddd18/reqpulse
 ```
 
 ## Quick start (Express)
 
 ```js
 const express = require('express');
-const reqpulse = require('reqpulse');
+const reqpulse = require('@siddd18/reqpulse');
 
 const app = express();
 const logger = reqpulse({ slowThreshold: 300 });
@@ -77,7 +77,7 @@ app.listen(3000);
 
 ```js
 const http = require('node:http');
-const reqpulse = require('reqpulse');
+const reqpulse = require('@siddd18/reqpulse');
 
 const logger = reqpulse({ format: 'tiny' });
 
@@ -91,7 +91,7 @@ http.createServer((req, res) => {
 ```js
 // ESM
 import express from 'express';
-import reqpulse from 'reqpulse';
+import reqpulse from '@siddd18/reqpulse';
 
 const app = express();
 app.use(reqpulse({ format: 'json' }));
@@ -99,7 +99,7 @@ app.use(reqpulse({ format: 'json' }));
 
 ```ts
 // TypeScript: types ship with the package, so you don't need @types/reqpulse
-import reqpulse, { LogEntry } from 'reqpulse'; // needs "esModuleInterop": true
+import reqpulse, { LogEntry } from '@siddd18/reqpulse'; // needs "esModuleInterop": true
 
 const logger = reqpulse({ slowThreshold: 200 });
 logger.events.on('slow', (e: LogEntry) => console.warn(e.url, e.durationMs));
@@ -197,7 +197,7 @@ You can run the full examples in the [`examples/`](./examples) folder:
 To see it working without writing any code:
 
 ```bash
-npx reqpulse --port 3000 --format dev --slow 500
+npx @siddd18/reqpulse --port 3000 --format dev --slow 500
 ```
 
 Then visit `/`, `/slow`, `/missing`, `/boom` and `/stats`.

@@ -1,6 +1,6 @@
 // ES module usage. Run with: node examples/esm-app.mjs
 import express from 'express';
-import reqpulse from '../src/index.mjs'; // in your project: import reqpulse from 'reqpulse'
+import reqpulse from '../src/index.mjs'; // in your project: import reqpulse from '@siddd18/reqpulse'
 
 const app = express();
 const logger = reqpulse({ format: 'dev' });

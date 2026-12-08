@@ -5,7 +5,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const express = require('express');
-const reqpulse = require('../src/index.js'); // in your project: require('reqpulse')
+const reqpulse = require('../src/index.js'); // in your project: require('@siddd18/reqpulse')
 
 const app = express();
 const stream = fs.createWriteStream(path.join(__dirname, 'access.log'), { flags: 'a' });

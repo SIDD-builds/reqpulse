@@ -2,7 +2,7 @@
 
 // Run with: npm run example   (then open http://localhost:3000)
 const express = require('express');
-const reqpulse = require('../src/index.js'); // in your project: require('reqpulse')
+const reqpulse = require('../src/index.js'); // in your project: require('@siddd18/reqpulse')
 
 const app = express();
 const logger = reqpulse({ format: 'dev', slowThreshold: 300 });

@@ -1,5 +1,5 @@
 {
-  "name": "reqpulse",
+  "name": "@siddd18/reqpulse",
   "version": "1.0.0",
   "description": "Zero-dependency request logger + timing middleware for Express and Node.js http — coloured logs, X-Response-Time header, slow-request detection, live stats and events.",
   "main": "src/index.js",
